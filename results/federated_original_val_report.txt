@@ -1,0 +1,28 @@
+FEDERATED GLOBAL MODEL EVALUATION
+============================================================
+
+Experiment: original
+Dataset split: val
+Model: federated_global_model.pth
+Number of images: 1529
+Average loss: 0.6238
+Accuracy: 0.8215
+Macro F1: 0.6710
+Weighted F1: 0.8083
+Melanoma recall: 0.3013
+
+CLASSIFICATION REPORT
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+       akiec       0.53      0.68      0.60        57
+         bcc       0.83      0.60      0.69        99
+         bkl       0.58      0.68      0.63       157
+          df       0.80      0.62      0.70        13
+         mel       0.76      0.30      0.43       156
+          nv       0.88      0.96      0.92      1027
+        vasc       0.71      0.75      0.73        20
+
+    accuracy                           0.82      1529
+   macro avg       0.73      0.65      0.67      1529
+weighted avg       0.82      0.82      0.81      1529

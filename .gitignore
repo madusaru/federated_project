@@ -1,0 +1,26 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.env
+data/
+*.pth
+*.pt
+*.ckpt
+.ipynb_checkpoints/
+.DS_Store
+
+# Backup and archive folders
+archive*/
+backup*/
+src_backup/
+
+# Temporary files
+*.log
+*.tmp
+
+# Large error-analysis images
+results/alpha5_melanoma_errors_page_*.png
+
+# Experimental backup modules
+src/federated/*backup*.py
+src/federated/*before*.py

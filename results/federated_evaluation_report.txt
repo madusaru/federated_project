@@ -1,0 +1,23 @@
+FEDERATED GLOBAL MODEL EVALUATION
+=======================================================
+
+Test Images: 1527
+Test Loss: 0.6157
+Test Accuracy: 0.8166
+Macro F1: 0.6617
+Weighted F1: 0.7969
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+       akiec       0.44      0.52      0.48        48
+         bcc       0.81      0.67      0.73        66
+         bkl       0.65      0.72      0.68       172
+          df       0.60      0.60      0.60        10
+         mel       0.73      0.25      0.37       186
+          nv       0.87      0.96      0.91      1016
+        vasc       0.79      0.93      0.86        29
+
+    accuracy                           0.82      1527
+   macro avg       0.70      0.66      0.66      1527
+weighted avg       0.81      0.82      0.80      1527
